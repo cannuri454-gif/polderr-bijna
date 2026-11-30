@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101920"><title>Municipality · Bijna</title>
+  <link rel="preload" href="./fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="./dashboard.css"><link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./panel.html" aria-label="Bijna reporting"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>bijna<span class="brand-dot">.</span></a>
+    <nav class="main-nav" aria-label="Workspace"><a href="./panel.html"><span data-icon="mic"></span>Reporting</a><a href="./dashboard.html" aria-current="page"><span data-icon="building"></span>Municipality</a></nav>
+    <div class="top-actions"><span class="demo-pill">Demo data</span><button class="text-button reset-button" id="reset-demo" type="button" title="Restore all demo reports and statuses"><span data-icon="reset"></span><span>Reset demo</span></button><button class="close-button" id="close-dashboard" type="button" aria-label="Close municipality dashboard" hidden><span data-icon="close"></span></button></div>
+  </header>
+  <main class="workspace">
+    <section class="workspace-intro" aria-labelledby="page-title">
+      <div><h1 id="page-title">Before a near-miss becomes a crash.</h1><p class="workspace-location"><span data-icon="pin"></span><span id="city-name">Local area</span><span class="context-separator" aria-hidden="true">·</span>Municipality workspace</p></div>
+      <div class="workspace-summary"><div><strong id="all-reports">—</strong><span>near-misses made visible</span></div><div><strong id="all-cases">—</strong><span>locations to learn from</span></div></div>
+    </section>
+    <div class="workspace-grid">
+      <section class="area-panel" aria-label="Near-miss locations">
+        <div class="map-card">
+          <div class="map-heading"><div><h2 id="area-name">Local near-misses</h2><p>Explore the reports behind each location</p></div><span class="live-pill"><span data-icon="activity"></span>Live</span></div>
+          <div class="map-canvas" id="map-canvas">
+            <div id="leaflet-map" class="leaflet-map" aria-label="Real street map of Leiden Bio Science Park"></div>
+            <div class="map-toolbar"><span id="map-caption" class="map-caption">Loading Leiden street map…</span><button id="map-mode" class="map-mode" type="button" title="Show all report locations"><span data-icon="locate"></span>Recenter</button></div>
+            <div class="map-legend"><span class="legend-marker"></span>Example reports · real locations<span class="legend-small">Select a point</span></div>
+          </div>
+        </div>
+        <section class="cases-card" aria-labelledby="cases-title"><div class="section-heading"><div><h2 id="cases-title">Where to act</h2><p>Ranked by reports × severity</p></div><span data-icon="route"></span></div><div id="case-list" class="case-list"><p class="loading-copy">Bringing local knowledge together…</p></div></section>
+        <div class="area-footer"><span data-icon="shield"></span>Earlier reports are demonstration data.</div>
+      </section>
+      <section class="evidence-card" aria-label="Case evidence file" aria-busy="true" id="evidence-card">
+        <div id="case-evidence" class="case-evidence"><div class="empty-state"><span class="empty-mark" data-icon="file" aria-hidden="true"></span><h2>Every story is a signal.</h2><p>Loading the evidence behind each location.</p></div></div>
+        <div class="case-actions" id="case-actions" hidden>
+          <div class="action-heading"><h3>Case progress</h3><span class="action-hint">Updates reach the reporter</span></div>
+          <div class="status-steps" role="group" aria-label="Case status">
+            <button type="button" data-status="new"><span class="step-icon" data-icon="inbox"></span><span>New</span></button><button type="button" data-status="assigned"><span class="step-icon" data-icon="assigned"></span><span>Assigned</span></button><button type="button" data-status="measure_planned"><span class="step-icon" data-icon="wrench"></span><span>Measure planned</span></button><button type="button" data-status="fixed"><span class="step-icon" data-icon="checkCircle"></span><span>Fixed</span></button>
+          </div>
+          <form id="measure-form" class="measure-form" hidden><label for="measure-input">What will make this location safer?</label><div><input id="measure-input" name="measure" value="Raised crossing + clear sight lines" maxlength="400" required><button class="primary-button" type="submit">Plan measure<span data-icon="arrowRight"></span></button><button id="cancel-measure" class="cancel-button" type="button" aria-label="Cancel planning measure"><span data-icon="close"></span></button></div></form>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="./vendor/leaflet/leaflet.js"></script><script type="module" src="./dashboard.js"></script>
+</body>
+</html>

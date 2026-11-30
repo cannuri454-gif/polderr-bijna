@@ -1,0 +1,6 @@
+# Local configuration and case data
+.env
+node_modules/
+server/data/
+server/test/.tmp-*/
+*.log

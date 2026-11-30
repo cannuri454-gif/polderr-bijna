@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bijna — driving simulator</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="vignette"></div>
+
+  <div id="hud">
+    <div id="street-label"></div>
+    <div id="speedo"><span id="speed-num">0</span><span class="unit">km/h</span></div>
+    <div id="msg" class="msg hidden"></div>
+    <div id="hint" class="hidden"></div>
+  </div>
+
+  <div id="toasts"></div>
+  <div id="notify" class="hidden"></div>
+
+  <div id="panel-wrap" aria-hidden="true">
+    <iframe id="panel-frame" title="Report panel" allow="microphone; autoplay"></iframe>
+  </div>
+
+  <div id="dash-wrap" class="hidden">
+    <button id="dash-back" type="button">← Back to the car</button>
+    <iframe id="dash-frame" title="Municipality dashboard" allow="microphone; autoplay"></iframe>
+  </div>
+
+  <div id="titlecard" class="hidden"><div class="inner"></div></div>
+  <div id="calib" class="hidden"></div>
+  <pre id="debug" class="hidden"></pre>
+
+  <div id="start">
+    <div class="start-inner">
+      <div class="brand">Bijna</div>
+      <div class="tag">report a near-miss, hands-free</div>
+      <div class="cta">click to start</div>
+      <div class="loading">building Einsteinweg…</div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101920"><title>Bijna · Make a near-miss visible</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23d62410'/%3E%3Ctext x='10' y='29' fill='%23ffffff' font-size='30' font-family='sans-serif'%3Eb%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="./fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./panel.css">
+  <link rel="stylesheet" href="./theme.css">
+  <script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embedded');</script>
+</head>
+<body>
+  <header class="site-header standalone"><a class="brand" href="./panel.html">bijna<span>.</span></a><span class="brand-note">Small stories. Safer streets.</span><nav aria-label="Main navigation"><a class="active" href="./panel.html" aria-current="page">Reporting</a><a href="./dashboard.html">Municipality <span data-icon="arrowUpRight"></span></a></nav><span class="demo-label">Prototype</span></header>
+  <main>
+    <div class="page-heading standalone"><div><h1>A near-miss.<br>A reason to change.</h1></div><p>Your everyday knowledge becomes<br>evidence for a safer neighbourhood.</p></div>
+    <section class="report-shell" aria-label="Near-miss report">
+      <div class="report-top"><div class="panel-brand">bijna<span>.</span> <span class="panel-tag">Near-miss report</span></div><span class="state-chip" id="state-chip"><span id="state-label">Ready when you are</span></span></div>
+      <div class="location-context"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><div class="context-caption">Incident location</div><strong id="location-name">Loading shared location…</strong><div class="context-meta"><span id="area">Leiden Bio Science Park</span><span id="context-time">Time captured when you start</span><span id="context-speed"></span></div></div></div>
+      <div class="report-columns">
+        <section class="story-column" aria-labelledby="story-heading">
+          <div class="section-title"><span class="step-number" data-icon="mic"></span><h2 id="story-heading">Your story</h2><span id="recording-clock">00:00</span></div>
+          <div class="transcript-frame"><p id="transcript-placeholder">What happened?<br><span>Tell it in your own words.</span></p><p id="transcript" aria-label="Live transcript"><span id="final-transcript"></span><span id="interim-transcript"></span></p></div>
+          <div class="sound-line" aria-hidden="true"><svg viewBox="0 0 420 38" preserveAspectRatio="none"><path d="M0 19h60m7 0h18m7 0h20m7-3v6m8-13v20m8-26v32m8-22v12m8-28v44m8-35v26m8-23v20m8-13v6m8-23v40m8-29v18m8-24v30m8-22v14m8-10v6m8-14v22m8-18v14m8-7h20m7 0h18m7 0h60"/></svg></div>
+          <p id="listening-hint" class="muted">One button. A few words. A collective voice.</p>
+          <div class="controls standalone">
+            <button id="mic-button" class="mic-button" aria-label="Start report"><svg id="mic-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg><span id="mic-label">Start report</span><span class="shortcut">SPACE</span></button>
+            <div class="options"><label for="language">Speaking in <select id="language"><option value="en-US">English</option><option value="nl-NL">Nederlands</option><option value="tr-TR">Türkçe</option></select></label><button id="demo-button" class="text-button" aria-pressed="false">Try a demo <kbd>D</kbd></button></div>
+            <details class="manual-input"><summary>Prefer to type your story?</summary><label class="sr-only" for="typed-story">Your near-miss story</label><textarea id="typed-story" rows="3" placeholder="Tell us what happened…"></textarea><button id="typed-submit" class="text-button">Use this story <span data-icon="arrowRight"></span></button></details>
+          </div>
+          <div id="error" class="error-message" role="alert" hidden></div>
+        </section>
+        <section class="evidence-column" aria-labelledby="evidence-heading">
+          <div class="section-title"><span class="step-number" data-icon="file"></span><h2 id="evidence-heading">Taking shape</h2><span id="extraction-mode" class="small-label">Fills as you speak</span></div>
+          <p class="section-description">Your words, organised into a report.</p>
+          <div class="fields">
+            <div class="field"><div class="field-label"><span class="field-icon" data-icon="file"></span> What happened</div><p data-field="what_happened" class="unknown">Waiting for your story</p></div>
+            <div class="field field-row"><div><div class="field-label"><span class="field-icon" data-icon="people"></span> Who is at risk</div><p data-field="who_is_at_risk" class="unknown">Not yet mentioned</p></div><div><div class="field-label"><span class="field-icon" data-icon="clock"></span> When it's dangerous</div><p data-field="when_dangerous" class="unknown">Not yet mentioned</p></div></div>
+            <div class="field"><div class="field-label"><span class="field-icon" data-icon="eye"></span> Contributing factors</div><p data-field="contributing_factors" class="unknown">Listening for context</p></div>
+            <div class="field"><div class="field-label"><span class="field-icon" data-icon="wrench"></span> Your suggested fix</div><p data-field="suggested_fix" class="unknown">Not yet mentioned</p></div>
+          </div>
+          <div id="route-progress" class="route-progress" hidden aria-live="polite"><div id="structured-step">Structured report</div><div id="routing-step">Finding the road manager</div><div id="case-step">Joining the evidence</div></div>
+          <details id="official-message" hidden><summary>Message to the municipality <span>NL <span data-icon="arrowUpRight"></span></span></summary><p id="official-text" lang="nl"></p><small>Sent via the municipal reporting channel (demo)</small></details>
+        </section>
+      </div>
+      <section id="success-card" class="success-card" hidden aria-live="polite"><div class="success-check" data-icon="check"></div><div><h2 id="success-title"></h2><p id="success-stats"></p><p id="success-routing"></p></div><button id="show-dashboard" class="text-button">See the case <span data-icon="arrowUpRight"></span></button></section>
+      <section id="case-notification" class="case-notification" hidden aria-live="polite"></section>
+      <footer class="panel-footer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6Z"/><path d="m8 12 3 3 5-6"/></svg>Audio isn't stored. Only the transcript and incident location are saved.</span><span id="demo-data-label" hidden>Demo data</span></footer>
+    </section>
+    <footer class="page-footer standalone"><span>From “almost” to action.</span><div><a href="./collect.html">Collect a local story</a><button id="reset-button" class="text-button"><span data-icon="reset"></span>Reset rehearsal</button></div></footer>
+  </main>
+  <script type="module" src="./panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "intersectionId": "einsteinweg-junction",
+  "name": "Einsteinweg × Ehrenfestweg",
+  "city": "Leiden",
+  "area": "Leiden Bio Science Park",
+  "landmark": "Beside the Collegezalengebouw, Leiden Bio Science Park",
+  "street": "Einsteinweg",
+  "lat": 52.1667952,
+  "lng": 4.4601703,
+  "roadManager": "Gemeente Leiden",
+  "roadManagerBasis": "NWB road-manager map (open data) — demo value, to verify",
+  "note": "Cycle crossing at Einsteinweg and Ehrenfestweg used by the simulator. OpenStreetMap node 4137265689. The shared intersectionId remains stable for simulator integration."
+}

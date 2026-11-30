@@ -1,0 +1,562 @@
+{
+  "label": "Demo data — fictional resident reports for the hackathon demonstration",
+  "note": "Fictional near-miss stories at real junctions in Leiden Bio Science Park. Junction coordinates come from OpenStreetMap; incidents are examples, not verified reports. Dates are anchored to reset day.",
+  "reports": [
+    {
+      "id": "seed-001",
+      "target": true,
+      "daysAgo": 427,
+      "localTime": "08:42",
+      "transcript": "A cyclist came out from behind a parked van. I had to brake hard. Please keep the crossing clear of parking.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-002",
+      "target": true,
+      "daysAgo": 404,
+      "localTime": "17:12",
+      "transcript": "Ik zag de fietser pas laat door de geparkeerde bestelbus. Een verhoogde oversteek zou helpen.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-003",
+      "target": true,
+      "daysAgo": 386,
+      "localTime": "08:48",
+      "transcript": "Walking across, I nearly stepped in front of a bus. The view was blocked by a van.",
+      "context": {
+        "involved": [
+          "pedestrian",
+          "bus"
+        ]
+      }
+    },
+    {
+      "id": "seed-004",
+      "target": true,
+      "daysAgo": 364,
+      "localTime": "08:36",
+      "transcript": "A car turned across my bicycle this morning. Students use this crossing every day.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-005",
+      "target": true,
+      "daysAgo": 343,
+      "localTime": "17:18",
+      "transcript": "Een auto gaf mij op de fiets geen voorrang. Graag de zichtlijnen vrijhouden.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-006",
+      "target": true,
+      "daysAgo": 322,
+      "localTime": "08:46",
+      "transcript": "The cyclist and I both stopped just in time. Parked vans block the view. A raised crossing would help.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-007",
+      "target": true,
+      "daysAgo": 302,
+      "localTime": "17:07",
+      "transcript": "Ik liep naar de bushalte en een auto reed te snel langs de oversteek. Dit gebeurt vaak.",
+      "context": {
+        "involved": [
+          "pedestrian",
+          "car"
+        ]
+      }
+    },
+    {
+      "id": "seed-008",
+      "target": true,
+      "daysAgo": 282,
+      "localTime": "08:44",
+      "transcript": "I could not see the cyclist behind a parked delivery van. Please remove parking near the crossing.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-009",
+      "target": true,
+      "daysAgo": 260,
+      "localTime": "17:22",
+      "transcript": "De bus moest hard remmen voor een fietser. Het zicht was slecht door geparkeerde voertuigen.",
+      "context": {
+        "involved": [
+          "bus",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-010",
+      "target": true,
+      "daysAgo": 240,
+      "localTime": "08:39",
+      "transcript": "I was cycling to class when a turning car almost hit me. We need a raised crossing here.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-011",
+      "target": true,
+      "daysAgo": 221,
+      "localTime": "17:15",
+      "transcript": "A pedestrian had to stop halfway as the bus passed. Please improve the sight lines.",
+      "context": {
+        "involved": [
+          "pedestrian",
+          "bus"
+        ]
+      }
+    },
+    {
+      "id": "seed-012",
+      "target": true,
+      "daysAgo": 200,
+      "localTime": "08:51",
+      "transcript": "Een fietser kwam achter een geparkeerde bus vandaan. Ik moest hard remmen. Geen parkeren bij de oversteek zou helpen.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-013",
+      "target": true,
+      "daysAgo": 181,
+      "localTime": "17:09",
+      "transcript": "A student on a bicycle swerved around a car at the crossing. The driver could not see past the parked van.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-014",
+      "target": true,
+      "daysAgo": 160,
+      "localTime": "08:47",
+      "transcript": "My child and I were walking when a car failed to yield. A raised crossing would help.",
+      "context": {
+        "involved": [
+          "pedestrian",
+          "car"
+        ]
+      }
+    },
+    {
+      "id": "seed-015",
+      "target": true,
+      "daysAgo": 141,
+      "localTime": "08:43",
+      "transcript": "Ik fiets hier elke ochtend. Vandaag zag de automobilist mij niet door een geparkeerde bestelbus.",
+      "context": {
+        "involved": [
+          "cyclist",
+          "car"
+        ]
+      }
+    },
+    {
+      "id": "seed-016",
+      "target": true,
+      "daysAgo": 120,
+      "localTime": "17:16",
+      "transcript": "The car stopped very close to my bike. Please keep sight lines clear near this crossing.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-017",
+      "target": true,
+      "daysAgo": 101,
+      "localTime": "08:49",
+      "transcript": "A parked van hid a cyclist from the turning bus. Both braked suddenly.",
+      "context": {
+        "involved": [
+          "cyclist",
+          "bus"
+        ]
+      }
+    },
+    {
+      "id": "seed-018",
+      "target": true,
+      "daysAgo": 80,
+      "localTime": "17:13",
+      "transcript": "Een voetganger schrok van een snel rijdende auto. De oversteek zou verhoogd moeten worden.",
+      "context": {
+        "involved": [
+          "pedestrian",
+          "car"
+        ]
+      }
+    },
+    {
+      "id": "seed-019",
+      "target": true,
+      "daysAgo": 60,
+      "localTime": "08:45",
+      "transcript": "A cyclist appeared from behind the parked vans. Third time this week. Please remove parking near the crossing.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-020",
+      "target": true,
+      "daysAgo": 39,
+      "localTime": "17:19",
+      "transcript": "Ik werd op de fiets bijna aangereden. Studenten steken hier in de middag over. Een verhoogde oversteek zou helpen.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-021",
+      "target": true,
+      "daysAgo": 19,
+      "localTime": "08:41",
+      "transcript": "The van blocked my view of a student on a bike. I had to brake hard.",
+      "context": {
+        "involved": [
+          "car",
+          "cyclist"
+        ]
+      }
+    },
+    {
+      "id": "seed-022",
+      "target": true,
+      "daysAgo": 3,
+      "localTime": "17:14",
+      "transcript": "I was walking with a colleague when a car stopped across the crossing. Please keep the sight lines clear.",
+      "context": {
+        "involved": [
+          "car",
+          "pedestrian"
+        ]
+      }
+    },
+    {
+      "id": "seed-023",
+      "daysAgo": 300,
+      "localTime": "08:40",
+      "transcript": "A cyclist had to brake for a car at the entrance.",
+      "context": {
+        "intersectionId": "bsp-west-entrance",
+        "locationName": "Einsteinweg × Niels Bohrweg",
+        "street": "Einsteinweg",
+        "involved": [
+          "cyclist",
+          "car"
+        ],
+        "lat": 52.167228,
+        "lng": 4.4570499
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45542651"
+    },
+    {
+      "id": "seed-024",
+      "daysAgo": 180,
+      "localTime": "17:10",
+      "transcript": "Ik zag een auto te laat toen ik op de fiets overstak.",
+      "context": {
+        "intersectionId": "bsp-west-entrance",
+        "locationName": "Einsteinweg × Niels Bohrweg",
+        "street": "Einsteinweg",
+        "involved": [
+          "cyclist",
+          "car"
+        ],
+        "lat": 52.167228,
+        "lng": 4.4570499
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45542651"
+    },
+    {
+      "id": "seed-025",
+      "daysAgo": 20,
+      "localTime": "08:50",
+      "transcript": "The crossing was difficult to see in the dark.",
+      "context": {
+        "intersectionId": "bsp-west-entrance",
+        "locationName": "Einsteinweg × Niels Bohrweg",
+        "street": "Einsteinweg",
+        "involved": [
+          "pedestrian",
+          "car"
+        ],
+        "lat": 52.167228,
+        "lng": 4.4570499
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45542651"
+    },
+    {
+      "id": "seed-026",
+      "daysAgo": 260,
+      "localTime": "17:05",
+      "transcript": "A bus and a bicycle both stopped suddenly at the crossing.",
+      "context": {
+        "intersectionId": "bsp-campus-stop",
+        "locationName": "Einsteinweg × Zernikedreef × Trambaan",
+        "street": "Einsteinweg",
+        "involved": [
+          "bus",
+          "cyclist"
+        ],
+        "lat": 52.1663495,
+        "lng": 4.4649587
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45538402"
+    },
+    {
+      "id": "seed-027",
+      "daysAgo": 110,
+      "localTime": "08:40",
+      "transcript": "Een bus blokkeerde het zicht op de oversteek.",
+      "context": {
+        "intersectionId": "bsp-campus-stop",
+        "locationName": "Einsteinweg × Zernikedreef × Trambaan",
+        "street": "Einsteinweg",
+        "involved": [
+          "pedestrian",
+          "bus"
+        ],
+        "lat": 52.1663495,
+        "lng": 4.4649587
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45538402"
+    },
+    {
+      "id": "seed-028",
+      "daysAgo": 10,
+      "localTime": "17:20",
+      "transcript": "I was walking to the stop when a car failed to yield.",
+      "context": {
+        "intersectionId": "bsp-campus-stop",
+        "locationName": "Einsteinweg × Zernikedreef × Trambaan",
+        "street": "Einsteinweg",
+        "involved": [
+          "pedestrian",
+          "car"
+        ],
+        "lat": 52.1663495,
+        "lng": 4.4649587
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45538402"
+    },
+    {
+      "id": "seed-029",
+      "daysAgo": 220,
+      "localTime": "08:35",
+      "transcript": "The parked van blocked my view at the cycle path.",
+      "context": {
+        "intersectionId": "bsp-north-path",
+        "locationName": "Niels Bohrweg × Wassenaarseweg",
+        "street": "Niels Bohrweg",
+        "involved": [
+          "car",
+          "cyclist"
+        ],
+        "lat": 52.1699008,
+        "lng": 4.4576244
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45552427"
+    },
+    {
+      "id": "seed-030",
+      "daysAgo": 100,
+      "localTime": "17:15",
+      "transcript": "Ik moest op de fiets hard remmen voor een auto.",
+      "context": {
+        "intersectionId": "bsp-north-path",
+        "locationName": "Niels Bohrweg × Wassenaarseweg",
+        "street": "Niels Bohrweg",
+        "involved": [
+          "car",
+          "cyclist"
+        ],
+        "lat": 52.1699008,
+        "lng": 4.4576244
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45552427"
+    },
+    {
+      "id": "seed-031",
+      "daysAgo": 30,
+      "localTime": "08:50",
+      "transcript": "A car passed too fast near the crossing.",
+      "context": {
+        "intersectionId": "bsp-north-path",
+        "locationName": "Niels Bohrweg × Wassenaarseweg",
+        "street": "Niels Bohrweg",
+        "involved": [
+          "car",
+          "pedestrian"
+        ],
+        "lat": 52.1699008,
+        "lng": 4.4576244
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45552427"
+    },
+    {
+      "id": "seed-032",
+      "daysAgo": 210,
+      "localTime": "17:25",
+      "transcript": "The delivery truck made it hard to see pedestrians.",
+      "context": {
+        "intersectionId": "bsp-service-lane",
+        "locationName": "Archimedesweg × Newtonweg",
+        "street": "Archimedesweg",
+        "involved": [
+          "pedestrian",
+          "truck"
+        ],
+        "lat": 52.1658245,
+        "lng": 4.4685462
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45537281"
+    },
+    {
+      "id": "seed-033",
+      "daysAgo": 90,
+      "localTime": "08:40",
+      "transcript": "Een auto gaf geen voorrang aan een voetganger.",
+      "context": {
+        "intersectionId": "bsp-service-lane",
+        "locationName": "Archimedesweg × Newtonweg",
+        "street": "Archimedesweg",
+        "involved": [
+          "pedestrian",
+          "car"
+        ],
+        "lat": 52.1658245,
+        "lng": 4.4685462
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45537281"
+    },
+    {
+      "id": "seed-034",
+      "daysAgo": 8,
+      "localTime": "17:10",
+      "transcript": "I had to stop on my bicycle when a van reversed.",
+      "context": {
+        "intersectionId": "bsp-service-lane",
+        "locationName": "Archimedesweg × Newtonweg",
+        "street": "Archimedesweg",
+        "involved": [
+          "cyclist",
+          "van"
+        ],
+        "lat": 52.1658245,
+        "lng": 4.4685462
+      },
+      "locationSource": "https://www.openstreetmap.org/node/45537281"
+    },
+    {
+      "id": "seed-035",
+      "daysAgo": 190,
+      "localTime": "08:45",
+      "transcript": "A cyclist almost hit a car at the parking exit.",
+      "context": {
+        "intersectionId": "bsp-east-parking",
+        "locationName": "Zernikedreef × Sylviusweg",
+        "street": "Zernikedreef",
+        "involved": [
+          "cyclist",
+          "car"
+        ],
+        "lat": 52.1670971,
+        "lng": 4.4672693
+      },
+      "locationSource": "https://www.openstreetmap.org/node/10148274544"
+    },
+    {
+      "id": "seed-036",
+      "daysAgo": 70,
+      "localTime": "17:15",
+      "transcript": "Een geparkeerde bus blokkeerde mijn zicht op de fietsers.",
+      "context": {
+        "intersectionId": "bsp-east-parking",
+        "locationName": "Zernikedreef × Sylviusweg",
+        "street": "Zernikedreef",
+        "involved": [
+          "cyclist",
+          "car"
+        ],
+        "lat": 52.1670971,
+        "lng": 4.4672693
+      },
+      "locationSource": "https://www.openstreetmap.org/node/10148274544"
+    },
+    {
+      "id": "seed-037",
+      "daysAgo": 5,
+      "localTime": "08:35",
+      "transcript": "A driver stopped too late while I was crossing on foot.",
+      "context": {
+        "intersectionId": "bsp-east-parking",
+        "locationName": "Zernikedreef × Sylviusweg",
+        "street": "Zernikedreef",
+        "involved": [
+          "pedestrian",
+          "car"
+        ],
+        "lat": 52.1670971,
+        "lng": 4.4672693
+      },
+      "locationSource": "https://www.openstreetmap.org/node/10148274544"
+    }
+  ]
+}

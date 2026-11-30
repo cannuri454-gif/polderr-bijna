@@ -1,0 +1,8 @@
+{
+  "_note": "Demo data. Used by the sim ONLY when the voice panel stays silent for 8 s after REPORT_STOP (rehearsing alone).",
+  "caseId": "case-einsteinweg-junction",
+  "reportNumber": 23,
+  "title": "Near-miss: cyclist on the Einsteinweg crossing",
+  "caseStats": { "total": 23, "cyclists": 17, "peakTimes": ["08:45", "17:15"], "firstReported": "2026-03-02" },
+  "defaultMeasure": "raised crossing + clear sight lines"
+}
